@@ -8,10 +8,10 @@
   "main": "app.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "nodemon app.js",
+    "start": "node init && nodemon app.js",
     "lint": "eslint .",
     "lint-fix": "eslint . --fix",
-    "build": "next build"
+    "build": "node init && next build"
   },
   "dependencies": {
     "body-parser": "^2.2.1",
